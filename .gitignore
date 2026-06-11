@@ -1,0 +1,17 @@
+# Compiled Java files
+*.class
+
+# CS report or written documents
+*.pdf
+*.docx
+
+# Mac system files
+.DS_Store
+
+# IDE/editor folders
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+*.tmp
